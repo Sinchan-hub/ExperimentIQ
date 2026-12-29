@@ -1,0 +1,20 @@
+test_decisions (test_core.StatisticsTests.test_decisions) ... ok
+test_demo_and_database (test_core.StatisticsTests.test_demo_and_database) ... ok
+test_equal_and_zero (test_core.StatisticsTests.test_equal_and_zero) ... ok
+test_known_example (test_core.StatisticsTests.test_known_example) ... ok
+test_missing_columns (test_core.StatisticsTests.test_missing_columns) ... ok
+test_revenue (test_core.StatisticsTests.test_revenue) ... ok
+test_segment_and_revenue (test_core.StatisticsTests.test_segment_and_revenue) ... ok
+test_size (test_core.StatisticsTests.test_size) ... ok
+test_sparse (test_core.StatisticsTests.test_sparse) ... ok
+test_srm (test_core.StatisticsTests.test_srm) ... ok
+test_validation (test_core.StatisticsTests.test_validation) ... ok
+test_demo_dashboard_and_save (test_dashboard.DashboardTests.test_demo_dashboard_and_save) ... 2026-12-28 23:47:42.031 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_upload_empty (test_dashboard.DashboardTests.test_upload_empty) ... 2026-12-28 23:47:43.393 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.842s
+
+OK
